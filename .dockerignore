@@ -1,0 +1,21 @@
+.git
+.github
+node_modules
+dist
+.vite
+.claude
+.idea
+.vscode
+*.log
+npm-debug.log*
+.dockerignore
+Dockerfile
+
+# Secrets (defensive — never bake into image)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.jks
